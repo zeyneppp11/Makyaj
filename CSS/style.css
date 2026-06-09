@@ -1,0 +1,453 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fff;
+    color: #1a1a1a;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* Navbar */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #d44c6f;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: #d44c6f;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-icons a {
+    color: #333;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+.nav-icons a:hover {
+    color: #d44c6f;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #fbe9f0 0%, #fff0f5 100%);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: #d44c6f20;
+    color: #d44c6f;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1e1e1e;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #5a5a5a;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background: #1e1e1e;
+    color: white;
+    padding: 14px 32px;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: 500;
+    display: inline-block;
+    transition: 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #d44c6f;
+    transform: scale(1.02);
+}
+
+/* Kategoriler */
+.categories {
+    padding: 70px 0;
+    background: #fff;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 48px;
+    letter-spacing: -0.5px;
+}
+
+.category-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.category-card {
+    text-align: center;
+    background: #faf6f8;
+    padding: 30px 25px;
+    border-radius: 24px;
+    width: 200px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    background: #fef0f5;
+}
+
+.category-card i {
+    font-size: 40px;
+    color: #d44c6f;
+    margin-bottom: 15px;
+}
+
+.category-card h4 {
+    font-weight: 600;
+}
+
+/* Ürünler */
+.products {
+    padding: 0 0 80px 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.25s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 30px -12px rgba(0,0,0,0.1);
+}
+
+.product-image {
+    position: relative;
+    overflow: hidden;
+    background: #f5f5f5;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.02);
+}
+
+.product-actions {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.product-card:hover .product-actions {
+    opacity: 1;
+}
+
+.action-btn {
+    background: white;
+    padding: 10px;
+    border-radius: 50%;
+    color: #1e1e1e;
+    font-size: 16px;
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-info {
+    padding: 18px;
+    text-align: center;
+}
+
+.product-info h4 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #d44c6f;
+    margin: 8px 0;
+}
+
+.quick-add {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 8px 18px;
+    border-radius: 40px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quick-add:hover {
+    background: #d44c6f;
+    border-color: #d44c6f;
+    color: white;
+}
+
+/* Özel Banner */
+.offer-banner {
+    background: #f3e9ec;
+    padding: 60px 20px;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.offer-banner h3 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.offer-banner span {
+    color: #d44c6f;
+}
+
+.newsletter {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.newsletter input {
+    padding: 14px 20px;
+    width: 280px;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+}
+
+.newsletter button {
+    background: #1e1e1e;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: #ccc;
+    padding: 60px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-grid h3, .footer-grid h4 {
+    color: white;
+    margin-bottom: 18px;
+}
+
+.footer-grid ul {
+    list-style: none;
+}
+
+.footer-grid ul li {
+    margin-bottom: 10px;
+}
+
+.footer-grid a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    color: #ccc;
+    font-size: 22px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #2a2a2a;
+    font-size: 14px;
+}
+/* Bölüm başlıkları */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.view-all {
+    color: #d44c6f;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.view-all:hover {
+    color: #b83a5a;
+    transform: translateX(5px);
+}
+
+/* Yeni ve indirim rozetleri */
+.badge-new {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #d44c6f;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.badge-sale {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e74c3c;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 1;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 13px;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+.product-image {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Bölüm arka planları */
+.new-arrivals {
+    padding: 40px 0;
+    background: white;
+}
+
+.sale-products {
+    padding: 40px 0;
+    background: #fdf2f8;
+}
+
+/* Yeni Gelenler ve İndirimdekiler sayfaları */
+.filter-header {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.filter-header h1 {
+    font-size: 36px;
+    color: #d44c6f;
+}
